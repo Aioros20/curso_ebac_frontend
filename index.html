@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site oficial do São Paulo Futebol Clube - O maior clube do mundo. Conheça nossa história, patrocinadores e entre em contato.">
+    <title>São Paulo Futebol Clube - O Maior Clube do Mundo</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="#" aria-label="São Paulo Futebol Clube">
+                        <h1>SÃO PAULO FC</h1>
+                    </a>
+                </div>
+                <button class="menu-toggle" aria-label="Abrir menu de navegação">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="#sobre">Sobre o Clube</a></li>
+                        <li><a href="#titulos">Títulos</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                        <li><a href="#patrocinadores">Patrocinadores</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h2>O MAIOR DO BRASIL</h2>
+                        <p>Com uma história repleta de glórias, o São Paulo FC é o único clube brasileiro a conquistar o Trí Campeonato Mundial.</p>
+                        <a href="#sobre" class="btn-primary">Conheça nossa história</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre">
+            <div class="container">
+                <div class="sobre-content">
+                    <div class="sobre-image">
+                        <img src="./images(Trabalho)/22439_71E5142E0FC84D72.webp" alt="Estádio do Morumbi lotado em um jogo do São Paulo FC" loading="lazy">
+                    </div>
+                    <div class="sobre-text">
+                        <h2>Sobre o Clube</h2>
+                        <p>Fundado em 25 de janeiro de 1930, o São Paulo Futebol Clube é um dos clubes mais vitoriosos do futebol mundial. Com mais de 20 milhões de torcedores espalhados por todo o mundo, o Tricolor Paulista acumula conquistas históricas que o consolidam como o maior clube do Brasil.</p>
+                        <p>Com 3 títulos da Copa Libertadores da América, 3 Mundiais de Clubes da FIFA, 6 Campeonatos Brasileiros e inúmeros estaduais, o São Paulo FC é referência em formação de atletas e gestão esportiva no país.</p>
+                        <a href="#titulos" class="btn-secondary">Ver títulos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="titulos" class="titulos">
+            <div class="container">
+                <h2>Principais Conquistas</h2>
+                <div class="titulos-grid">
+                    <div class="titulo-card">
+                        <div class="titulo-icon">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <h3>Mundial de Clubes</h3>
+                        <p>3 títulos (1992, 1993, 2005)</p>
+                    </div>
+                    <div class="titulo-card">
+                        <div class="titulo-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Libertadores</h3>
+                        <p>3 títulos (1992, 1993, 2005)</p>
+                    </div>
+                    <div class="titulo-card">
+                        <div class="titulo-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3>Brasileirão</h3>
+                        <p>6 títulos (1977, 1986, 1991, 2006, 2007, 2008)</p>
+                    </div>
+                    <div class="titulo-card">
+                        <div class="titulo-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Copa do Brasil</h3>
+                        <p>1 título (2023)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="patrocinadores" class="patrocinadores">
+            <div class="container">
+                <h2>Patrocinadores Oficiais</h2>
+                <div class="patrocinadores-grid">
+                    <div class="patrocinador">
+                        <img src="./images(Trabalho)/new-balance-logo-16.webp" alt="Logo da New Balance" loading="lazy">
+                    </div>
+                    <div class="patrocinador">
+                        <img src="./images(Trabalho)/banco-inter-logo-92EFE3F3D2-seeklogo.com.webp" alt="Logo do Banco Inter" loading="lazy">
+                    </div>
+                    <div class="patrocinador">
+                        <img src="./images(Trabalho)/LG_Logo_2008_High_Res.webp" alt="Logo da LG" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="contato">
+            <div class="container">
+                <h2>Contato</h2>
+                <div class="contato-content">
+                    <div class="contato-form">
+                        <h3>Quer trabalhar no Clube? Fale conosco</h3>
+                        <form id="form-contato">
+                            <div class="form-group">
+                                <input type="text" id="nome" placeholder="Seu nome" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="Seu email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="telefone" placeholder="Seu telefone">
+                            </div>
+                            <div class="form-group">
+                                <textarea id="mensagem" placeholder="Sua mensagem" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary">Enviar Mensagem</button>
+                        </form>
+                    </div>
+                    <div class="contato-info">
+                        <div class="social-links">
+                            <h3>Nos acompanhe</h3>
+                            <div class="social-icons">
+                                <a href="#" aria-label="Siga-nos no Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" aria-label="Siga-nos no Youtube">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                                <a href="#" aria-label="Siga-nos no Twitter">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" aria-label="Siga-nos no Facebook">
+                                    <i class="fab fa-facebook"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="localizacao">
+                            <h3>Venha até nós</h3>
+                            <p><i class="fas fa-map-marker-alt"></i> Praça Roberto Gomes Pedrosa, 1 - Morumbi, São Paulo - SP</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2023 São Paulo Futebol Clube. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
